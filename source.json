@@ -12,6 +12,16 @@
       "tintColor": "#0A84FF",
       "versions": [
         {
+          "version": "0.4.2",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "size": 28992538,
+          "sha256": "ce2c4332b992e6a363625146e3ba5fea68f63189e5a780b503cee4bdf8180a3b",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/Marchisceddu/timonia-releases/releases/download/v0.4.2/Timonia.ipa",
+          "localizedDescription": "# v0.4.2\nA small polish update that ensures the brand typography renders properly in standalone iOS builds.\n\n### Fixes & Improvements\n- **Startup Wordmark:** Bundled the Outfit fonts natively in the iOS app so the Timonia wordmark and tagline no longer fall back to the system font on launch."
+        },
+        {
           "version": "0.4.1",
           "buildVersion": "1",
           "date": "2026-11-08",
