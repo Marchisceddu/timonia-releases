@@ -12,6 +12,16 @@
       "tintColor": "#0A84FF",
       "versions": [
         {
+          "version": "0.5.0",
+          "buildVersion": "1",
+          "date": "2026-12-11",
+          "size": 27904075,
+          "sha256": "3e6b59ef282d3703d130cc5ca120ede06514af77f4bc6f7a78151e10d88e96f2",
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/Marchisceddu/timonia-releases/releases/download/v0.5.0/Timonia.ipa",
+          "localizedDescription": "# v0.5.0\nA security and reliability update: safer sign-in and account protection, stronger bank linking and group invites, and fixes to sync and money handling. Please update to keep connecting banks and changing your email.\n\n### What's New\n- **Protected Email Changes:** Changing your email now asks for your password, or a fresh sign-in with your provider.\n- **Safer Bank Linking:** Connecting a bank is now completed from inside your own signed-in app, so a bank consent can't end up on someone else's account.\n- **Safer Group Invites:** Only group admins can create the personal link for a member who isn't on Timonia yet, and a link redeemed by an existing member now needs approval.\n- **Private Emails:** Your email is visible only to accepted friends.\n\n### Fixes & Improvements\n- **Stronger Accounts:** Closed account takeover paths, added limits on repeated wrong passwords and codes, and changing your password now signs out your other sessions.\n- **Unique Usernames:** Usernames are now unique regardless of capitalization. Any existing duplicate gets a number added.\n- **Reliable Sync:** Fixed a case where some changes could never reach your device, and issues around logout and account switching.\n- **Money & Bank Imports:** Fixed expenses that could be saved halfway, identical bank movements being merged, and shared balances after deleting an expense.\n- **Visual Polish:** More readable red in the light theme and consistent card shadows."
+        },
+        {
           "version": "0.4.2",
           "buildVersion": "1",
           "date": "2026-11-29",
