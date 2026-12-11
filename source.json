@@ -12,6 +12,16 @@
       "tintColor": "#0A84FF",
       "versions": [
         {
+          "version": "0.6.0",
+          "buildVersion": "1",
+          "date": "2026-12-11",
+          "size": 27988085,
+          "sha256": "d390933e73dd3b0f023ed3d261549538a7384af8db7b40b48b474d6f70d573ee",
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/Marchisceddu/timonia-releases/releases/download/v0.6.0/Timonia.ipa",
+          "localizedDescription": "# v0.6.0\nA reports update: a redesigned monthly report you can export as a printable PDF, every category one tap away, and reports that only count months you fully tracked.\n\n### What's New\n- **Export to PDF:** Every monthly report can be exported as a print-ready A4 PDF to save, print or share. It includes all your categories, insights, biggest expenses and budget results, over as many pages as needed, with your username and email in the header.\n- **Redesigned Monthly Report:** The monthly report now matches the rest of the app, with swipeable charts (Categories, Cash flow, Spending) and your other months one tap away.\n- **All Categories:** The \"Others\" row in the Categories chart now opens the full list of the period's categories, each with its own detail.\n\n### Fixes & Improvements\n- **Full Months Only:** Reports now start from your first full month, so a month you only partly tracked no longer skews reports and averages.\n- **Empty Charts:** A chart with no data now shows its outline and a short message, with a button to jump to the latest period that has data.\n- **Visual Polish:** Categories chart first, a tidier category legend, centered arrows and square icons in the monthly report, consistent with the rest of the app."
+        },
+        {
           "version": "0.5.0",
           "buildVersion": "1",
           "date": "2026-12-11",
