@@ -12,6 +12,16 @@
       "tintColor": "#0A84FF",
       "versions": [
         {
+          "version": "0.6.1",
+          "buildVersion": "1",
+          "date": "2026-12-12",
+          "size": 28011691,
+          "sha256": "4e69289bac9f99eae930c450c346083cbf76c476c34385f3aebd9275682ccc58",
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/Marchisceddu/timonia-releases/releases/download/v0.6.1/Timonia.ipa",
+          "localizedDescription": "# v0.6.1\nA privacy and polish update: hide your amounts on the Home screen with one tap, tidier account cards and a smoother theme switch.\n\n### What's New\n- **Hide Amounts:** Tap the eye next to the refresh button on the \"All accounts\" card to hide your balances, income, expenses and transaction amounts on the Home screen. Tap it again to show them. Your choice is remembered even after you close the app.\n- **One Menu per Card:** Bank cards now keep all their actions in the ••• menu: refresh, reconnect or renew access, hide amounts and disconnect. Cash cards also offer \"Hide amounts\" in their menu.\n\n### Fixes & Improvements\n- **Smoother Theme Switch:** Switching between light and dark now fades smoothly from the old colors to the new ones.\n- **Transaction Details:** A transaction's details and edit cards no longer go blank while they close.\n- **Centered Windows:** The buttons at the bottom of centered windows now stay inside the card."
+        },
+        {
           "version": "0.6.0",
           "buildVersion": "1",
           "date": "2026-12-11",
